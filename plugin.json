@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "yumelle",
+  "displayName": "Yumelle: sleep, breathing and meditation",
+  "version": "1.1.0",
+  "description": "Guided breathing, sourced sleep guides and crisis lines from yumelle.com, in Hebrew and English. Free, read-only, no key.",
+  "author": { "name": "Yumelle", "email": "hello@yumelle.com", "url": "https://yumelle.com/" },
+  "homepage": "https://yumelle.com/developers/",
+  "repository": "https://github.com/Myjewell/yumelle-agent-skills",
+  "keywords": ["sleep", "breathing", "meditation", "mindfulness", "hebrew", "mcp"]
+}
